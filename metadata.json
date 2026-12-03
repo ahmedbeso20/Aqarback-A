@@ -1,0 +1,6 @@
+{
+  "name": "Aqar-Back",
+  "description": "منصة Aqar-Back لإرجاع العقارات للمطور أو إعادة بيعها بخطوات واضحة مع API وقاعدة بيانات وتحديد مواقع GPS ومشروع Flutter و Dart متكامل.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
